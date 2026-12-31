@@ -1,6 +1,13 @@
-# Adaptive Taskbar
+# Adaptive Taskbar (Beta)
 
-**Windows 11 x64 · Windhawk · v0.1.0 preview · GPL-3.0-only**
+**Windows 11 x64 · Windhawk · v0.1.0 Beta · GPL-3.0-only**
+
+> [!WARNING]
+> **Beta · Development paused / 测试版 · 暂停开发**
+>
+> On Windows 11, the active window can resize noticeably later than the taskbar when maximizing or snapping. This can cause a second visible jump. Use a fixed taskbar height if you need stable window layouts.
+>
+> Windows 11 上最大化或分屏时，窗口可能在任务栏缩放后才调整大小，出现二次跳动。对布局稳定性要求较高时，建议停用本插件，使用固定高度。
 
 Keep the taskbar visible while giving maximized and snapped windows more room.
 Activate a floating window or return to the desktop to restore the regular size.
